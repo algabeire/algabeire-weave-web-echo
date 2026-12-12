@@ -211,8 +211,9 @@ function Index() {
         <div className="mt-12 space-y-6">
           <Video id="vXu_-LhEqLE" title="How to Perform Ruqyah Over Yourself & Family, Part 1/2" />
           <Video id="liz1MrkFFq0" title="How to Perform Ruqyah Over Yourself & Family, Part 2/2" />
-          <Video id="-Yp6YUX-3GU" title="Additional video" />
+          <Video id="y8GtNHX0_ys" title="Signs and Symptoms of Magic" />
         </div>
+
       </main>
 
       <footer className="border-t border-border py-10 text-center text-sm text-muted-foreground">
