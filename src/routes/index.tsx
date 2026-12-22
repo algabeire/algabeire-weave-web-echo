@@ -22,9 +22,19 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-function Video({ id, title }: { id: string; title: string }) {
+function Video({
+  id,
+  title,
+  className = "rounded-sm",
+}: {
+  id: string;
+  title: string;
+  className?: string;
+}) {
   return (
-    <div className="aspect-video w-full overflow-hidden rounded-sm bg-foreground/5">
+    <div
+      className={`aspect-video w-full overflow-hidden ${className} bg-foreground/5`}
+    >
       <iframe
         className="h-full w-full"
         src={`https://www.youtube.com/embed/${id}`}
@@ -209,9 +219,21 @@ function Index() {
         </div>
 
         <div className="mt-12 space-y-6">
-          <Video id="vXu_-LhEqLE" title="How to Perform Ruqyah Over Yourself & Family, Part 1/2" />
-          <Video id="liz1MrkFFq0" title="How to Perform Ruqyah Over Yourself & Family, Part 2/2" />
-          <Video id="y8GtNHX0_ys" title="Signs and Symptoms of Magic" />
+          <Video
+            id="vXu_-LhEqLE"
+            title="How to Perform Ruqyah Over Yourself & Family, Part 1/2"
+            className="rounded-[14px]"
+          />
+          <Video
+            id="liz1MrkFFq0"
+            title="How to Perform Ruqyah Over Yourself & Family, Part 2/2"
+            className="rounded-[14px]"
+          />
+          <Video
+            id="y8GtNHX0_ys"
+            title="Signs and Symptoms of Magic"
+            className="rounded-[14px]"
+          />
         </div>
 
       </main>
